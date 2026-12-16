@@ -1,0 +1,10 @@
+# В публикацию попадают только эти файлы. Рабочие ноутбуки в корне
+# содержат выводы с переписками, данными и результатами экспериментов.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/notebooks/
+/notebooks/*
+!/notebooks/solution.ipynb
+!/notebooks/rubert_cv_8.ipynb
